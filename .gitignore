@@ -5,3 +5,5 @@ build.sh
 .idea
 .deps
 .DS_Store
+config.bat
+node_modules
